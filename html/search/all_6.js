@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['g_0',['g',['../structColor.html#ab5656e995bddd43d286c7ff5629a31dd',1,'Color']]],
+  ['generateray_1',['generateRay',['../classRayTracer_1_1Camera.html#a8dd834cef4b24444181a2013af4d725e',1,'RayTracer::Camera']]],
+  ['getcamera_2',['getCamera',['../classParsing.html#af42a88836617510fa07e020f9936c7dd',1,'Parsing']]],
+  ['getcolor_3',['getColor',['../classAPrimitive.html#a95f8ab36e640fcc8717df033f9fe0d68',1,'APrimitive::getColor()'],['../classComposite.html#af514cf1a6682db758c87530ca1eac3ca',1,'Composite::getColor()'],['../classCone.html#a4c94637b5fe5bab5cc8a7f0870c7aae7',1,'Cone::getColor()'],['../classCylinder.html#a5ccaffd5abe422eb8429e05bc7a7f5e6',1,'Cylinder::getColor()'],['../classIPrimitive.html#ac484dafef634c71aad2936469711d782',1,'IPrimitive::getColor()'],['../classPlane.html#acb8c59194790b37e91aa05678e249a9d',1,'Plane::getColor()'],['../classSphere.html#a72abe0e59f082f85b5f06ed983479355',1,'Sphere::getColor()'],['../classTriangle.html#a3b976e33d02a32e8781ddc36d412d1f3',1,'Triangle::getColor()']]],
+  ['getcones_4',['getCones',['../classParsing.html#a634fe21a885611d612898c496a971b01',1,'Parsing']]],
+  ['getcylinders_5',['getCylinders',['../classParsing.html#a45cdc594fe515187bf9f869fe4d80636',1,'Parsing']]],
+  ['getdirection_6',['getDirection',['../classRayTracer_1_1Camera.html#a1ca21094f4cc5735882541b667d5e0b1',1,'RayTracer::Camera']]],
+  ['getfov_7',['getFov',['../classRayTracer_1_1Camera.html#a41de635644a596023d0533ad7a14f8dd',1,'RayTracer::Camera']]],
+  ['getgroups_8',['getGroups',['../classParsing.html#a150e8048072c9dd92abee28461fb3761',1,'Parsing']]],
+  ['getheight_9',['getHeight',['../classRayTracer_1_1Camera.html#a03327345da53e7386d79d4796803f670',1,'RayTracer::Camera']]],
+  ['getlight_10',['getLight',['../classParsing.html#ab403f053225f4bbea42eec783cd493d0',1,'Parsing']]],
+  ['getplanes_11',['getPlanes',['../classParsing.html#a24fdd9c0b2b1027c3c66e715a87cd19a',1,'Parsing']]],
+  ['getposition_12',['getPosition',['../classRayTracer_1_1Camera.html#ab92a55e7350be3da641d88173a91e536',1,'RayTracer::Camera']]],
+  ['gets_13',['gets',['../classITransform.html#a6161acc6ef71cda431bc06441326049f',1,'ITransform::gets()'],['../classRotation.html#ad4104d42272f6d3b5e0d196fbb4f4254',1,'Rotation::gets()'],['../classTranslation.html#ab8d4efabb2000e780a406a02a766855b',1,'Translation::gets()']]],
+  ['getspheres_14',['getSpheres',['../classParsing.html#afa1d2193cee1b4c4deb8c60ff6b123f2',1,'Parsing']]],
+  ['gettriangles_15',['getTriangles',['../classParsing.html#a53ad1044ac72cae957037545c1608bbb',1,'Parsing']]],
+  ['getwidth_16',['getWidth',['../classRayTracer_1_1Camera.html#afc91f068710471bce8c1bfb55bf5427f',1,'RayTracer::Camera']]],
+  ['getx_17',['getX',['../classMath_1_1Vector3D.html#a248834d6e762d3f97b1ce21a7376cdab',1,'Math::Vector3D']]],
+  ['gety_18',['getY',['../classMath_1_1Vector3D.html#a32b5d0158d313b203c69b0faa4913750',1,'Math::Vector3D']]],
+  ['getz_19',['getZ',['../classMath_1_1Vector3D.html#a7d726d5f6b6496b6bff9d38198c34d0b',1,'Math::Vector3D']]],
+  ['group_20',['GROUP',['../structGROUP.html',1,'']]]
+];

@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['_5fcamera_0',['_camera',['../classParsing.html#acb16d570e30f3055de9424c6bd8bf3ec',1,'Parsing']]],
+  ['_5fcones_1',['_cones',['../classParsing.html#ad197c147b28ad0570179814495c84610',1,'Parsing']]],
+  ['_5fcylinders_2',['_cylinders',['../classParsing.html#a6b2b86c5ab9b28dadea8bce90da4007e',1,'Parsing']]],
+  ['_5fdiffuse_3',['_diffuse',['../classDirectionalLight.html#a1c61900576243fe5e56d6ac957c00134',1,'DirectionalLight']]],
+  ['_5fdirection_4',['_direction',['../classRayTracer_1_1Ray.html#a97eccf1a7160c35b34462ce48dca7fcd',1,'RayTracer::Ray::_direction'],['../classDirectionalLight.html#aba117a418e8759743f64990e37284de6',1,'DirectionalLight::_direction']]],
+  ['_5fgroups_5',['_groups',['../classParsing.html#a92dc811e1edbeea03d8d50a01a5c3cba',1,'Parsing']]],
+  ['_5flight_6',['_light',['../classParsing.html#afe34f432582d10937439104930fb4424',1,'Parsing']]],
+  ['_5fmultiplier_7',['_multiplier',['../classAmbientLight.html#a19df1daa90ad176874174f32fcdc87be',1,'AmbientLight']]],
+  ['_5fnormal_8',['_normal',['../classPlane.html#a64fe1133da446e9c8e23bb2cd7d508bc',1,'Plane']]],
+  ['_5forigin_9',['_origin',['../classRayTracer_1_1Ray.html#abca298123c131d3b43dc1a80d4406859',1,'RayTracer::Ray::_origin'],['../classPlane.html#a400453ea6d30f23ca383d92e8a59a10a',1,'Plane::_origin']]],
+  ['_5fplanes_10',['_planes',['../classParsing.html#a06679693ec72d21fc3415740b4684f6a',1,'Parsing']]],
+  ['_5fprimitives_11',['_primitives',['../classComposite.html#ac2eabc5fce5d149cda666670b2956fc9',1,'Composite']]],
+  ['_5fspheres_12',['_spheres',['../classParsing.html#ab0b243c3fea190539093cf6311c09713',1,'Parsing']]],
+  ['_5ftriangles_13',['_triangles',['../classParsing.html#a1a6236152fcccf233bcb99c5346d2430',1,'Parsing']]],
+  ['_5fx_14',['_x',['../classMath_1_1Vector3D.html#af06dd51213e0bb80d4f37d58bedc0ad5',1,'Math::Vector3D::_x'],['../classMath_1_1Point3D.html#a26237d5ef3056488d9d72a9a76fd8b11',1,'Math::Point3D::_x']]],
+  ['_5fy_15',['_y',['../classMath_1_1Vector3D.html#ae7e9163bf02b47cc70e7957e65682e6b',1,'Math::Vector3D::_y'],['../classMath_1_1Point3D.html#a2e195abf5c3cb112e5f4635a47b9b78e',1,'Math::Point3D::_y']]],
+  ['_5fz_16',['_z',['../classMath_1_1Vector3D.html#ae3192da3a938da957fee8266984e41f2',1,'Math::Vector3D::_z'],['../classMath_1_1Point3D.html#aea10753925b21965228c3b1f9f094e77',1,'Math::Point3D::_z']]]
+];

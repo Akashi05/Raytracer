@@ -1,0 +1,117 @@
+##
+## EPITECH PROJECT, 2024
+## B-OOP-400-COT-4-1-raytracer-romaric.dega
+## File description:
+## .note.txt
+##
+
+
+# === Sphère ===
+Equation ::: (x − Cx)² + (y - Cy)² + (z - Cz)² = r²
+
+    . Le rayon est donné par P(t) = O + t . D 
+        avec O : origine du rayon
+            D : Direction du rayon 
+            t : param à trouver 
+    . On substitue P(t) dans l'équation de la sphère
+        (Ox + t.Dx - Cx)² + (Oy + t.Dy - Cy)² + (Oz + t.Dz - Cz)² = r²
+        En considérant OC = O - C on obtient:
+            (OCx + t.Dx)² + (OCy + t.Dy)² + (OCz + t.Dz)² = r²
+        En développant chaque terme on obtient:
+            (OCx² + 2.OCx.t.Dx + t².Dx²) + (OCy² + 2.OCy.t.Dy + t².Dy²) + (OCz² + 2.OCz.t.Dz + t².Dz²) = r²
+    . Finalement on obtient:
+        (t² . (D.D)) + (t.2.(OC.D)) + (OC.OC - r²) = 0
+    . So :
+        a = D.D
+        b = 2.(OC.D)
+        c = OC.OC - r²
+    . Solution : t = [-b ± sqrt(b² - 4ac)] / (2a)
+        - On prend la plus petite t > 0 pour l'intersection visible.
+
+# === Cône ===
+Equation ::: (X - A) . (X - A) - [((X - A) . V)² / tan²(θ)] = 0
+    - A : apex (sommet du cône)
+    - V : axe du cône (normalisé, ||V|| = 1)
+    - θ : angle d'ouverture du cône
+    - tan(θ) : facteur d'ouverture (souvent noté k)
+
+    . Le rayon est donné par P(t) = O + t . D 
+        avec O : origine du rayon
+            D : Direction du rayon 
+            t : param à trouver 
+    . On substitue P(t) dans l'équation du cône
+        (O + t.D - A) . (O + t.D - A) - [((O + t.D - A) . V)² / tan²(θ)] = 0
+        En considérant OA = O - A (vecteur de l'apex à l'origine), on obtient:
+            (OA + t.D) . (OA + t.D) - [((OA + t.D) . V)² / tan²(θ)] = 0
+    . Développement
+        - Premier terme : (OA + t.D) . (OA + t.D) = OA.OA + 2t (OA.D) + t² (D.D)
+        - Deuxième terme : ((OA + t.D) . V)² = (OA.V + t.D.V)²
+            = (OA.V)² + 2t (OA.V)(D.V) + t² (D.V)²
+            Divisé par tan²(θ) : -[(OA.V)² / tan²(θ)] - [2t (OA.V)(D.V) / tan²(θ)] - [t² (D.V)² / tan²(θ)]
+    . Combinaison
+        t² [D.D - (D.V)² / tan²(θ)] + t [2 (OA.D) - 2 (OA.V)(D.V) / tan²(θ)] + [OA.OA - (OA.V)² / tan²(θ)] = 0
+    . Finalement on obtient:
+        (t² . [D.D - (D.V)² / tan²(θ)]) + (t . [2 (OA.D) - 2 (OA.V)(D.V) / tan²(θ)]) + (OA.OA - (OA.V)² / tan²(θ)) = 0
+    . So :
+        a = D.D - (D.V)² / tan²(θ)
+        b = 2 [OA.D - (OA.V)(D.V) / tan²(θ)]
+        c = OA.OA - (OA.V)² / tan²(θ)
+    . Solution : t = [-b ± sqrt(b² - 4ac)] / (2a)
+        - On prend la plus petite t > 0 pour l'intersection visible.
+    . Remarque : Dans ton code, on simplifie en supposant V aligné sur Z, d'où les termes comme -(k * k) * Dz².
+
+# === Cylindre ===
+Equation ::: (X - C) . (X - C) - [((X - C) . V)²] = r²
+    - C : centre de la base du cylindre
+    - V : axe du cylindre (normalisé, ||V|| = 1)
+    - r : rayon du cylindre
+
+    . Le rayon est donné par P(t) = O + t . D 
+        avec O : origine du rayon
+            D : Direction du rayon 
+            t : param à trouver 
+    . On substitue P(t) dans l'équation du cylindre
+        (O + t.D - C) . (O + t.D - C) - [((O + t.D - C) . V)²] = r²
+        En considérant OC = O - C (vecteur du centre à l'origine), on obtient:
+            (OC + t.D) . (OC + t.D) - [((OC + t.D) . V)²] = r²
+    . Développement
+        - Premier terme : (OC + t.D) . (OC + t.D) = OC.OC + 2t (OC.D) + t² (D.D)
+        - Deuxième terme : ((OC + t.D) . V)² = (OC.V + t.D.V)²
+            = (OC.V)² + 2t (OC.V)(D.V) + t² (D.V)²
+            Soustrait de r² : -[(OC.V)² - r²] - [2t (OC.V)(D.V)] - [t² (D.V)²]
+    . Combinaison
+        t² [D.D - (D.V)²] + t [2 (OC.D) - 2 (OC.V)(D.V)] + [OC.OC - (OC.V)² - r²] = 0
+    . Finalement on obtient:
+        (t² . [D.D - (D.V)²]) + (t . [2 (OC.D) - 2 (OC.V)(D.V)]) + (OC.OC - (OC.V)² - r²) = 0
+    . So :
+        a = D.D - (D.V)²
+        b = 2 [OC.D - (OC.V)(D.V)]
+        c = OC.OC - (OC.V)² - r²
+    . Solution : t = [-b ± sqrt(b² - 4ac)] / (2a)
+        - On prend la plus petite t > 0 pour l'intersection visible.
+    . Remarque : Cela donne les intersections sur la surface latérale; il faut aussi vérifier les disques aux extrémités.
+
+# === Plan ===
+Equation ::: (X - P) . N = 0
+    - P : un point sur le plan
+    - N : normale du plan (normalisée, ||N|| = 1)
+
+    . Le rayon est donné par P(t) = O + t . D 
+        avec O : origine du rayon
+            D : Direction du rayon 
+            t : param à trouver 
+    . On substitue P(t) dans l'équation du plan
+        (O + t.D - P) . N = 0
+    . Développement
+        (O - P) . N + t (D . N) = 0
+        En considérant OP = O - P, on obtient:
+            (OP . N) + t (D . N) = 0
+    . Résolution pour t
+        t = - (OP . N) / (D . N)
+    . Condition
+        - Si |D . N| < 0 (presque parallèle), pas d'intersection
+        - t doit être ≥ 0 pour une intersection visible
+    . Finalement
+        t = (P - O) . N / (D . N)
+        - On vérifie t ≥ 0 et on accepte si vrai.
+    . Remarque : La normale N est déjà fournie et utilisée directement.

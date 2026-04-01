@@ -1,0 +1,86 @@
+\doxysection{Raytracer.\+hpp}
+\hypertarget{Raytracer_8hpp_source}{}\label{Raytracer_8hpp_source}\index{include/Raytracer.hpp@{include/Raytracer.hpp}}
+\mbox{\hyperlink{Raytracer_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{**\ EPITECH\ PROJECT,\ 2024}}
+\DoxyCodeLine{00003\ \textcolor{comment}{**\ B-\/OOP-\/400-\/COT-\/4-\/1-\/raytracer-\/romaric.dega}}
+\DoxyCodeLine{00004\ \textcolor{comment}{**\ File\ description:}}
+\DoxyCodeLine{00005\ \textcolor{comment}{**\ raytracer.hpp}}
+\DoxyCodeLine{00006\ \textcolor{comment}{*/}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <cmath>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Math_8hpp}{Math.hpp}}"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{namespace\ }\mbox{\hyperlink{namespaceRayTracer}{RayTracer}}\ \{}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{class\ }Ray\ \{}
+\DoxyCodeLine{00019\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Point3D}{Math::Point3D}}\ \mbox{\hyperlink{classRayTracer_1_1Ray_a53a293631bca1c12edf4dc4e0b634272}{origin}};}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\ \mbox{\hyperlink{classRayTracer_1_1Ray_ae035fb2e2303a4be305dfb2d42373d97}{direction}};}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classRayTracer_1_1Ray_a9f44aead3e15fc54b6750601831e4cbd}{Ray}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classRayTracer_1_1Ray_aed11c614f08511a493b4a2b6763d2767}{Ray}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classMath_1_1Point3D}{Math::Point3D}}\&\ \mbox{\hyperlink{classRayTracer_1_1Ray_a53a293631bca1c12edf4dc4e0b634272}{origin}},\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\&\ \mbox{\hyperlink{classRayTracer_1_1Ray_ae035fb2e2303a4be305dfb2d42373d97}{direction}})}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{classRayTracer_1_1Ray_a53a293631bca1c12edf4dc4e0b634272}{origin}}(\mbox{\hyperlink{classRayTracer_1_1Ray_a53a293631bca1c12edf4dc4e0b634272}{origin}}),\ \mbox{\hyperlink{classRayTracer_1_1Ray_ae035fb2e2303a4be305dfb2d42373d97}{direction}}(\mbox{\hyperlink{classRayTracer_1_1Ray_ae035fb2e2303a4be305dfb2d42373d97}{direction}})\ \{\}}
+\DoxyCodeLine{00037\ \ \ \ \ \};}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classRayTracer_1_1Rectangle3D}{Rectangle3D}}\ \{}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Point3D}{Math::Point3D}}\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ae3889f3b0a85e5163c84ec7127fdd8ec}{origin}};}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_a0affa60b75ae5407ad0614283c259f32}{bottom\_side}};}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ad9349f41584a75da6682cb5c506068e9}{left\_side}};}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_a78cac70e0214a9db571c69153beba9b2}{Rectangle3D}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classMath_1_1Point3D}{Math::Point3D}}\&\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ae3889f3b0a85e5163c84ec7127fdd8ec}{origin}},\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\&\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_a0affa60b75ae5407ad0614283c259f32}{bottom\_side}},\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\&\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ad9349f41584a75da6682cb5c506068e9}{left\_side}})}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ae3889f3b0a85e5163c84ec7127fdd8ec}{origin}}(\mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ae3889f3b0a85e5163c84ec7127fdd8ec}{origin}}),\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_a0affa60b75ae5407ad0614283c259f32}{bottom\_side}}(\mbox{\hyperlink{classRayTracer_1_1Rectangle3D_a0affa60b75ae5407ad0614283c259f32}{bottom\_side}}),\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ad9349f41584a75da6682cb5c506068e9}{left\_side}}(\mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ad9349f41584a75da6682cb5c506068e9}{left\_side}})\ \{\}}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Point3D}{Math::Point3D}}\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_a071bc9182ac3033f6e89da0665e6e32b}{pointAt}}(\textcolor{keywordtype}{double}\ u,\ \textcolor{keywordtype}{double}\ v)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\ point\_vec\ =\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_a0affa60b75ae5407ad0614283c259f32}{bottom\_side}}\ *\ u\ +\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ad9349f41584a75da6682cb5c506068e9}{left\_side}}\ *\ v;}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classRayTracer_1_1Rectangle3D_ae3889f3b0a85e5163c84ec7127fdd8ec}{origin}}\ +\ point\_vec;}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00056\ \ \ \ \ \};}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classRayTracer_1_1Camera}{Camera}}\ \{}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Point3D}{Math::Point3D}}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a9e7083d409963cc5e10e3f216987d3ae}{position}};}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\ \mbox{\hyperlink{classRayTracer_1_1Camera_ab1a351b9c117c52edb683c314980a157}{direction}};}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a1a7d8c11e0e3f6d8af151965fc2d2cb4}{fov}};}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a7c17ea521857ae95a29af22b4db49cdb}{width}};}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classRayTracer_1_1Camera_add9f55c0d373b1b7297b61b3f44c1168}{height}};}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a65d1f898ffb3dac2a0b352873fa4f593}{aspectRatio}};}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classRayTracer_1_1Camera_abba98192384bf63fda84926e0408fee7}{calculatePlaneHeight}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ 2.0\ *\ std::tan(\mbox{\hyperlink{classRayTracer_1_1Camera_a1a7d8c11e0e3f6d8af151965fc2d2cb4}{fov}}\ *\ M\_PI\ /\ 360.0);}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00077\ }
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a671e148a1974e78c0a1b3ac26d7fb113}{calculatePlaneWidth}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classRayTracer_1_1Camera_abba98192384bf63fda84926e0408fee7}{calculatePlaneHeight}}()\ *\ \mbox{\hyperlink{classRayTracer_1_1Camera_a65d1f898ffb3dac2a0b352873fa4f593}{aspectRatio}};}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classRayTracer_1_1Camera_a0f8ed38d3e1878cd8e98b88962bb7e56}{Camera}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classMath_1_1Point3D}{Math::Point3D}}\&\ pos,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\&\ dir,\ \textcolor{keywordtype}{double}\ fovDeg,\ \textcolor{keywordtype}{int}\ w,\ \textcolor{keywordtype}{int}\ h)}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{classRayTracer_1_1Camera_a9e7083d409963cc5e10e3f216987d3ae}{position}}(pos),\ \mbox{\hyperlink{classRayTracer_1_1Camera_ab1a351b9c117c52edb683c314980a157}{direction}}(dir.normalized()),\ \mbox{\hyperlink{classRayTracer_1_1Camera_a1a7d8c11e0e3f6d8af151965fc2d2cb4}{fov}}(fovDeg),\ \mbox{\hyperlink{classRayTracer_1_1Camera_a7c17ea521857ae95a29af22b4db49cdb}{width}}(w),\ \mbox{\hyperlink{classRayTracer_1_1Camera_add9f55c0d373b1b7297b61b3f44c1168}{height}}(h),}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classRayTracer_1_1Camera_a65d1f898ffb3dac2a0b352873fa4f593}{aspectRatio}}(static\_cast<double>(\mbox{\hyperlink{classRayTracer_1_1Camera_a7c17ea521857ae95a29af22b4db49cdb}{width}})\ /\ \mbox{\hyperlink{classRayTracer_1_1Camera_add9f55c0d373b1b7297b61b3f44c1168}{height}})\ \{\}}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classRayTracer_1_1Ray}{Ray}}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a8dd834cef4b24444181a2013af4d725e}{generateRay}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a65d1f898ffb3dac2a0b352873fa4f593}{aspectRatio}}\ =\ \textcolor{keyword}{static\_cast<}\textcolor{keywordtype}{double}\textcolor{keyword}{>}(\mbox{\hyperlink{classRayTracer_1_1Camera_a7c17ea521857ae95a29af22b4db49cdb}{width}})\ /\ \mbox{\hyperlink{classRayTracer_1_1Camera_add9f55c0d373b1b7297b61b3f44c1168}{height}};}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ planeHeight\ =\ \mbox{\hyperlink{classRayTracer_1_1Camera_abba98192384bf63fda84926e0408fee7}{calculatePlaneHeight}}();}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ planeWidth\ =\ \mbox{\hyperlink{classRayTracer_1_1Camera_a671e148a1974e78c0a1b3ac26d7fb113}{calculatePlaneWidth}}();}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ u\ =\ (2.0\ *\ (x\ +\ 0.5)\ /\ \mbox{\hyperlink{classRayTracer_1_1Camera_a7c17ea521857ae95a29af22b4db49cdb}{width}}\ -\/\ 1.0)\ *\ (planeWidth\ /\ 2.0);}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ v\ =\ (1.0\ -\/\ 2.0\ *\ (y\ +\ 0.5)\ /\ \mbox{\hyperlink{classRayTracer_1_1Camera_add9f55c0d373b1b7297b61b3f44c1168}{height}})\ *\ (planeHeight\ /\ 2.0);}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\ rayDir\ =\ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}(u,\ v,\ -\/1.0);}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rayDir\ =\ rayDir.\mbox{\hyperlink{classMath_1_1Vector3D_a81618826dbe0ac615c797a8f228418a6}{normalized}}();}
+\DoxyCodeLine{00101\ }
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classRayTracer_1_1Ray}{Ray}}(\mbox{\hyperlink{classRayTracer_1_1Camera_a9e7083d409963cc5e10e3f216987d3ae}{position}},\ rayDir);}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Point3D}{Math::Point3D}}\ \mbox{\hyperlink{classRayTracer_1_1Camera_ab92a55e7350be3da641d88173a91e536}{getPosition}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a9e7083d409963cc5e10e3f216987d3ae}{position}};\ \}}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMath_1_1Vector3D}{Math::Vector3D}}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a1ca21094f4cc5735882541b667d5e0b1}{getDirection}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classRayTracer_1_1Camera_ab1a351b9c117c52edb683c314980a157}{direction}};\ \}}
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a41de635644a596023d0533ad7a14f8dd}{getFov}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a1a7d8c11e0e3f6d8af151965fc2d2cb4}{fov}};\ \}}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classRayTracer_1_1Camera_afc91f068710471bce8c1bfb55bf5427f}{getWidth}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a7c17ea521857ae95a29af22b4db49cdb}{width}};\ \}}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classRayTracer_1_1Camera_a03327345da53e7386d79d4796803f670}{getHeight}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classRayTracer_1_1Camera_add9f55c0d373b1b7297b61b3f44c1168}{height}};\ \}}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00110\ \}}
+\DoxyCodeLine{00111\ }
+
+\end{DoxyCode}

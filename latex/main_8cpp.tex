@@ -1,0 +1,52 @@
+\doxysection{src/main.cpp File Reference}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{src/main.cpp@{src/main.cpp}}
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include "{}../include/\+Scene.\+hpp"{}}\newline
+{\ttfamily \#include "{}../include/\+Scene\+Factory.\+hpp"{}}\newline
+{\ttfamily \#include "{}../include/parsing.\+hpp"{}}\newline
+{\ttfamily \#include "{}../include/\+Ambient\+Light.\+hpp"{}}\newline
+{\ttfamily \#include $<$SFML/\+Graphics.\+h$>$}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classMath_1_1Vector3D}{Math\+::\+Vector3D}} $>$ \mbox{\hyperlink{main_8cpp_a49c5ecbe9d74648a18b39df1123a5fd0}{render\+Scene}} (const \mbox{\hyperlink{classScene}{Scene}} \&scene, const std\+::string \&filename)
+\item 
+void \mbox{\hyperlink{main_8cpp_add68664bfaad44d58cb627d510469d2b}{display\+SFML}} (const std\+::vector$<$ \mbox{\hyperlink{classMath_1_1Vector3D}{Math\+::\+Vector3D}} $>$ \&pixels, int width, int height, sf\+::\+Render\+Window \&window)
+\item 
+int \mbox{\hyperlink{main_8cpp_a0c99d968a34e803d378692bde2e3f18f}{main}} (int ac, char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}av)
+\begin{DoxyCompactList}\small\item\em Point d\textquotesingle{}entrée du programme de ray tracing. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{main_8cpp_add68664bfaad44d58cb627d510469d2b}\label{main_8cpp_add68664bfaad44d58cb627d510469d2b} 
+\index{main.cpp@{main.cpp}!displaySFML@{displaySFML}}
+\index{displaySFML@{displaySFML}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{displaySFML()}{displaySFML()}}
+{\footnotesize\ttfamily void display\+SFML (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{classMath_1_1Vector3D}{Math\+::\+Vector3D}} $>$ \&}]{pixels,  }\item[{int}]{width,  }\item[{int}]{height,  }\item[{sf\+::\+Render\+Window \&}]{window }\end{DoxyParamCaption})}
+
+\Hypertarget{main_8cpp_a0c99d968a34e803d378692bde2e3f18f}\label{main_8cpp_a0c99d968a34e803d378692bde2e3f18f} 
+\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}\item[{int}]{ac,  }\item[{char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{av }\end{DoxyParamCaption})}
+
+
+
+Point d\textquotesingle{}entrée du programme de ray tracing. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ac} & Nombre d\textquotesingle{}arguments. \\
+\hline
+{\em av} & Liste des arguments ({\ttfamily config\+\_\+file} attendu). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Code de sortie ({\ttfamily 84} en cas d\textquotesingle{}erreur, {\ttfamily 0} si succès). 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a49c5ecbe9d74648a18b39df1123a5fd0}\label{main_8cpp_a49c5ecbe9d74648a18b39df1123a5fd0} 
+\index{main.cpp@{main.cpp}!renderScene@{renderScene}}
+\index{renderScene@{renderScene}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{renderScene()}{renderScene()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classMath_1_1Vector3D}{Math\+::\+Vector3D}} $>$ render\+Scene (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classScene}{Scene}} \&}]{scene,  }\item[{const std\+::string \&}]{filename }\end{DoxyParamCaption})}
+
